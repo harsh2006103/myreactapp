@@ -43,13 +43,17 @@ function App() {
 
           <dl className="mt-6 space-y-3 rounded-2xl bg-slate-50 p-4 dark:bg-slate-800">
             <div className="flex items-start justify-between gap-4">
-              <dt className="text-sm font-medium text-slate-500 dark:text-slate-400">Location</dt>
+              <dt className="text-sm font-medium text-slate-500 dark:text-slate-400">
+                Location
+              </dt>
               <dd className="text-right text-sm font-semibold text-slate-800 dark:text-slate-100">
                 Surat, Gujarat
               </dd>
             </div>
             <div className="flex items-start justify-between gap-4 border-t border-slate-200 pt-3 dark:border-slate-700">
-              <dt className="text-sm font-medium text-slate-500 dark:text-slate-400">Education</dt>
+              <dt className="text-sm font-medium text-slate-500 dark:text-slate-400">
+                Education
+              </dt>
               <dd className="max-w-[65%] text-right text-sm font-semibold text-slate-800 dark:text-slate-100">
                 B.E. in Computer Engineering
               </dd>
@@ -69,6 +73,7 @@ function App() {
             >
               Message
             </button>
+            <button>Harsh</button>
           </div>
         </section>
       </article>
