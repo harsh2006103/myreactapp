@@ -20,7 +20,7 @@ function App() {
         {isDark ? "Light mode" : "Dark mode"}
       </button>
 
-      <article className="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl shadow-slate-300/40 transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900 dark:shadow-black/30">
+      <article className="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0px_5px_15px_rgba(120,13,56,0.2)] transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900 dark:shadow-black/30">
         <header className="relative flex flex-col items-center bg-gradient-to-br from-violet-700 via-indigo-600 to-blue-500 px-6 pb-6 pt-8 text-center">
           <div className="mb-4 grid h-20 w-20 place-items-center rounded-full border-4 border-white/80 bg-white text-2xl font-bold tracking-wide text-violet-700 shadow-lg">
             HC
@@ -54,7 +54,7 @@ function App() {
               <dt className="text-sm font-medium text-slate-500 dark:text-slate-400">
                 Education
               </dt>
-              <dd className="max-w-[65%] text-right text-sm font-semibold text-slate-800 dark:text-slate-100">
+              <dd className="max-w-[65%] text-right text-sm font-semibold text-[#2563EB] dark:text-slate-100">
                 B.E. in Computer Engineering
               </dd>
             </div>
@@ -73,7 +73,7 @@ function App() {
             >
               Message
             </button>
-            <button>Harsh</button>
+            <button className="rounded-[20px] border ">Harsh</button>
           </div>
         </section>
       </article>
